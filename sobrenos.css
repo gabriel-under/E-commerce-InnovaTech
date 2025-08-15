@@ -1,0 +1,575 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+     font-family: "Poppins", sans-serif;
+     
+    
+    
+}
+
+.cabecario{
+    display: flex;
+    text-align: center;
+    background-color:#5899f4 ;
+    height: 12vh;
+    
+   
+}
+.menu{
+   display: flex;
+    position: relative;
+    margin-left: 0%;
+   
+    
+}
+ .menu>#iconemenu{
+  margin-left:5% ;
+  margin-top: 0;
+   width: 35%;
+   opacity: 0;
+        height: 10vh;
+ 
+  
+}
+.menu>#caixa{
+    position: absolute;
+    opacity: 0;
+    margin-top: 5vh;
+    
+    z-index: 1002;
+    
+    
+    
+}
+.menu>.barra{
+    width: 0;
+    opacity: 0;
+    right: 0;
+    border-radius: 5px;
+    position: fixed;
+    display: flex;
+    z-index: 1001;
+    background-color: rgb(127, 171, 212);
+    height: 0;
+    transform: translateX(100%); /* Inicialmente fora da tela */
+    transition: transform 0.3s ease;
+    
+    
+}
+
+
+
+
+
+  #logo{
+  width: 5%;
+  height: 10vh;
+  margin-left: 1%;
+  }
+
+
+.cabecario>#inicio{
+    color: blue;
+    margin-left: 5%;
+    margin-top: 4vh;
+    font-weight: 600;
+}
+.cabecario>#produtos{
+    color: blue;
+    margin-left: 5%;
+    margin-top: 4vh;
+    font-weight: 600;
+    
+    
+}
+.cabecario>#barradepesquisa{
+    background-color: white;
+    border: solid white;
+    width: 14%;
+    height: 3vh;
+    margin-left: 5%;
+    margin-top: 4vh;
+    border-radius: 20px;
+    transition: 0.5s;
+}
+.cabecario>#barradepesquisa:hover{
+   background-color: rgb(173, 208, 226);
+   border: solid rgb(173, 208, 226);
+}
+.cabecario>#nos{
+    color: black;
+    font-size: 15px;
+    margin-left: 5%;
+    margin-top: 4vh;
+}
+.cabecario>#buscas{
+    color: blue;
+    font-size: 15px;
+    margin-left: 5%;
+    margin-top: 4vh;
+    font-weight: 600;
+}
+.cabecario>#pedidos{
+    color: blue;
+    font-weight: 600;
+    font-size: 15px;
+    margin-left: 5%;
+    margin-top: 4vh;
+}
+.cabecario>#contato{
+    color: blue;
+    font-weight: 600;
+    font-size: 15px;
+    margin-left: 5%;
+    margin-top: 4vh;
+}
+.cabecario>#cadastro{
+    color: blue;
+    font-weight: 600;
+    font-size: 15px;
+    margin-left: 5%;
+    margin-top: 4vh;
+}
+.cabecario>#nos{
+    color: blue;
+    font-weight: 600;
+    font-size: 15px;
+    margin-left: 5%;
+    margin-top: 4vh;
+}
+
+
+.imagens{
+   flex-direction: column;
+   
+   
+}
+.linha1{
+    display: flex;
+    margin-left: 14%;
+    margin-top: 4vh;
+    
+    
+}
+#img1{
+    width: 30%;
+    height: 40vh;
+}
+#about1{
+    margin-top: 10vh;
+    font-size: 20px;
+    margin-left: 2%;
+    text-align: left;
+}
+
+
+
+.linha2{
+    display: flex;
+    margin-top: 2vh;
+    flex-direction: row-reverse;
+    margin-right: 22%;
+    
+
+}
+#about2{
+    margin-right: 2%;
+    margin-top: 6vh;
+    text-align: left;
+    font-size: 20px;
+}
+#img2{
+    width: 35%;
+    height: 30vh;
+    margin-left: 2%;
+    
+}
+
+
+.rodape{
+ display: flex;
+ text-align: center;
+ flex-direction: column;
+  background-color: rgb(160, 160, 253);
+ height: 45vh;
+ margin-top: 6vh;
+}
+.copright{
+    display: flex;
+    text-align: center;
+    margin-left: 38%;
+    margin-top: 5vh;
+    font-weight: 600;
+}
+#cop{
+    font-size: 20px;
+    
+}
+#innovatech{
+    font-size: 20px;
+    margin-left: 3%;
+}
+
+
+.contatorodape{
+    display: flex;
+    text-align: center;
+   margin-left: 32%;
+    margin-top: 3vh;
+    font-weight: 600;
+}
+#contact2{
+    font-size: 20px;
+    
+    
+}
+#email{
+    font-size: 20px;
+}
+#numero{
+    font-size: 20px;
+    margin-left: 2%;
+}
+
+
+
+.icons{
+    display: flex;
+    text-align: center;
+    margin-top: 4vh;
+    margin-left: 38%;
+    font-weight: 600;
+    font-size: 20px;
+}
+#facebook{
+    width: 5%;
+height: 4vh;
+margin-left: 1%;
+}
+#instagram{
+      width: 5%;
+height: 4vh;
+margin-left: 1%;
+}
+#twitter{
+width: 5%;
+height: 4vh;
+margin-left: 2%;
+}
+@media screen and (min-width: 556px) and (max-width: 1100px){
+    .cabecario{
+      display: flex;
+      text-align: center;
+      
+    }
+  
+    .cabecario>#logo{
+      object-fit: contain;
+      width:20%;
+      margin-top: 1rem;
+      margin-left: 0;
+      height: 8vh;
+    }
+     .cabecario>#inicio{
+      margin-left: 1%;
+      font-size: 14px;
+    }
+    .cabecario>#produtos{
+     margin-left: 2%;
+     font-size: 14px;
+    }
+    .cabecario>input#barradepesquisa{
+      
+      width:30%;
+      display: none;
+      height: auto;
+      margin-top: 0;
+    }
+    .cabecario>#nos{
+      font-size: 14px;
+      margin-left: 2%;
+    }
+    .cabecario>#buscas{
+      font-size: 14px;
+      margin-left: 2%;
+    }
+    .cabecario>#pedidos{
+      font-size: 14px;
+      margin-left: 2%;
+    }
+    .cabecario>#contato{
+      font-size: 14px;
+      margin-left: 2%;
+    }
+    .cabecario>#cadastro{
+      font-size: 12px;
+      margin-left: 2%;
+      margin-top: 4vh;
+    }
+
+
+    .imagens{
+        display: flex;
+        text-align: center;
+        
+        
+    }
+    .linha1{
+        width: 75%;
+    }
+    .linha1>#img1{
+        object-fit: contain;
+        width: 45%;
+        height: 25vh;
+        margin-top: 2rem;
+       
+    }
+    #about1{
+        font-size: 17px;
+        margin-left: 5%;
+        margin-top: 4rem;
+    }
+     .linha2{
+       
+        width: 65%;
+        margin-left: 15%;
+        
+     }
+    .linha2>#img2{
+        object-fit: contain;
+        width: 45%;
+        height: 25vh;
+        margin-top: 2rem;
+    }
+    #about2{
+        font-size: 17px;
+        margin-top: 4rem;
+    }
+
+
+    .rodape{
+        display: flex;
+        text-align: center;
+        flex-direction: column;
+      }
+      .rodape>.copright{
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        
+        margin-left: 0;
+      }
+       .rodape>#cop{
+        margin-left: 0;
+      }
+      .rodape>#innovatech{
+        margin-left: 0;
+        
+      }
+    
+      .rodape>.contatorodape{
+        display: flex;  
+        text-align: center;
+        flex-direction: column;
+        margin-left: 0;
+    
+      }
+      .contatorodape>#contact2{
+      margin-left: 0;
+      }
+      .contatorodape>#email{
+        margin-left: 0;
+    
+      }
+      .contatorodape>#numero{
+        margin-left: 0;
+      }
+      #redessociais{
+        margin-top: 1vh;
+      }
+      #facebook{
+        margin-top: 0;
+      }
+}  
+/*555px*/
+@media screen and (max-width: 555px) {
+   .cabecario > a{
+        display: none;
+    }
+     
+
+    #logo{
+  width: 15%;
+  height: 10vh;
+object-fit: contain;
+  margin-left: 1%;
+  }
+  .cabecario > input#barradepesquisa{
+    width: 40%;
+    margin-left: 15%;
+  }
+    
+     .menu>#iconemenu{
+        width: 35%;
+        height: 10vh;
+        margin-left: 55%;
+        opacity: 1;
+       
+       
+     }
+    .menu>#caixa{
+        opacity: 0;
+        margin-top: 3vh;
+        margin-left: 55%;
+        
+    }
+    input[type="checkbox"]{
+        
+        z-index: 1002;
+        width: 30px;
+        height: 30px;
+        
+    }
+    #caixa:checked{
+        margin-top: 1rem;
+        margin-left: 60%;
+        
+    }
+     
+    #caixa:checked~.barra{
+    width: 30%;
+    height: 40vh;
+    position: fixed;
+    opacity: 1;
+    margin-top: 0;
+    display: flex;
+    right: 0;
+    text-align: left;
+    flex-direction: column;
+     transform: translateX(0);
+     
+     
+    
+}
+#iconclosed{
+    stroke: black;
+    
+    height: 6vh;
+    margin-left: 41%;
+    margin-top: 1vh;
+}
+.centerlinks{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.centerlinks > a{
+  color: black;
+  margin-top: 2vh;
+  font-size: 13px;
+  font-weight: 500;
+}
+    .imagens{
+    flex-direction: column;
+    
+  }
+   .imagens>.linha1{
+    flex-direction: column;
+     margin-top: 2vh;
+   }
+   
+   .linha1>#img1{
+    width: 50%;
+    height: 15vh;
+     object-fit: contain;
+    margin-left: 15%;
+   }
+   .linha1>#about1{
+    margin-top: 1vh;
+    margin-right: 20%;
+    font-size: 14px;
+    text-align: center;
+   }
+
+   .imagens>.linha2{
+    flex-direction: column;
+   }
+
+   .linha2>#img2{
+    width: 50%;
+    height: 15vh;
+    object-fit: contain;
+    margin-left: 38%;
+   }
+
+   .linha2>#about2{
+    font-size: 14px;
+    margin-left: 25%;
+    margin-top: 1vh;
+    text-align: center;
+    
+   }
+   
+   
+   .rodape{
+    flex-direction: column;
+    height: 46vh;
+   }
+    .rodape>.copright{
+    flex-direction: column;
+    margin-left: 1%;
+    
+    
+  }
+  .copright>#cop{
+    font-size: 14px;
+  }
+  .copright>#innovatech{
+    font-size: 13px;
+  }
+
+   .rodape>.contatorodape{
+    flex-direction: column;
+    margin-left: 1%;
+    
+    }
+    .contatorodape>#contact2{
+        font-size: 14px;
+    }
+     .contatorodape>#email{
+        font-size: 14px;
+     }
+     .contatorodape>#numero{
+        font-size: 14px;
+     }
+
+
+
+   .icons{
+    flex-direction: column;
+   }
+   .icons>#redessociais{
+    font-size: 14px;
+    margin-right: 55%;
+   }
+   .icons>#facebook{
+ width: 8%;
+ height: 4vh;
+ margin-top: 2vh;
+ margin-left: 19%;
+
+   }
+   .icons>#instagram{
+ width: 8%;
+ height: 4vh;
+ margin-left: 19%;
+   }
+   .icons>#twitter{
+ width: 8%;
+ height: 4vh;
+ margin-left: 19%;
+   }
+ 
+  }
